@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Frontend Mentor | Results summary component</title>
+  </head>
+
+  <body
+    class="flex flex-col items-center justify-center min-h-screen bg-[hsl(0,0%,100%)] md:bg-[hsl(225,100%,94%)]"
+  >
+    <div
+      class="flex flex-col md:flex-row bg-white w-full max-w-md md:max-w-3xl md:rounded-3xl md:shadow-xl"
+    >
+      <header
+        class="flex flex-col gap-4 items-center justify-center bg-gradient-to-b from-[hsl(252,100%,67%)] to-[hsl(241,81%,54%)] text-white text-center rounded-b-3xl md:rounded-3xl md:w-1/2"
+      >
+        <h1 class="font-semibold opacity-70 pt-4">Your Result</h1>
+        <div
+          class="flex flex-col items-center justify-center rounded-full w-36 h-36 bg-gradient-to-b from-[hsl(256_72%_46%)] to-[hsl(241_72%_46%/_0)]"
+        >
+          <span class="text-6xl font-extrabold text-white">76</span>
+          <span class="text-xs text-[hsl(241_100%_89%)/_0.5] opacity-50"
+            >of 100</span
+          >
+        </div>
+        <h2 class="font-bold text-2xl">Great</h2>
+        <p
+          class="text-[hsl(241_100%_89%)/_0.75] text-[20px] w-3/4 pb-6 md:text-[24px] md:w-1/2"
+        >
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </header>
+
+      <section
+        class="flex flex-col gap-4 bg-white m-4 md:rounded-tr-3xl md:rounded-br-3xl md:m-0 md:p-4 md:w-1/2"
+      >
+        <h3 class="font-bold text-xl opacity-80 pl-6 pt-6 pb-6">Summary</h3>
+        <div
+          class="flex flex-row gap-4 justify-around p-4 rounded-xl bg-[hsl(0_100%_67%/_0.06)]"
+        >
+          <span class="text-md text-[hsl(0_100%_67%)] font-semibold"
+            >&#x26A1; Reaction
+          </span>
+          <p><span class="font-bold">80</span> / 100</p>
+        </div>
+        <div
+          class="flex flex-row gap-4 justify-around p-4 rounded-xl bg-[hsl(39_100%_56%/_0.06)]"
+        >
+          <span class="text-lg text-[hsl(39_100%_56%)] font-semibold"
+            >&#x1F9E0; Memory</span
+          >
+          <p><span class="font-bold">92</span> / 100</p>
+        </div>
+        <div
+          class="flex flex-row gap-4 justify-around p-4 rounded-xl bg-[hsl(166_100%_37%/_0.06)]"
+        >
+          <span class="text-lg text-[hsl(166_100%_37%)] font-semibold"
+            >&#x1F4AC; Verbal</span
+          >
+          <p><span class="font-bold">61</span> / 100</p>
+        </div>
+        <div
+          class="flex flex-row gap-4 justify-around p-4 rounded-xl bg-[hsl(234_85%_45%/_0.06)]"
+        >
+          <span class="text-lg text-[hsl(234_85%_45%)] font-semibold"
+            >&#x1F441; Visual</span
+          >
+          <p><span class="font-bold">72</span> / 100</p>
+        </div>
+        <button
+          type="button"
+          class="bg-gray-600 text-white font-bold py-3 px-6 rounded-3xl hover:bg-gradient-to-b from-[hsl(252,100%,67%)] to-[hsl(241,81%,54%)]"
+        >
+          Continue
+        </button>
+      </section>
+    </div>
+  </body>
+</html>
